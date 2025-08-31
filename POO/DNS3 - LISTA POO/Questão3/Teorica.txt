@@ -1,0 +1,1 @@
+Optei em usar interfaces pois a questão era moldada para execução de atividades e não seria tão útil usar classe astrata porque as filhas não poderiam herdar de outras classes dificultando um pouquinho minha vida no arraylist

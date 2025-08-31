@@ -1,0 +1,1 @@
+Resolvi implementar a interface chamando elas como default para os atributos da respectiva cor eu achei muito útil para o Dragão contudo para as demais só serviu para setar a cor do bicho e avisar que setou, mas depois de setar a class é muito útil pois ela define todos os hábitos dos monstros.
